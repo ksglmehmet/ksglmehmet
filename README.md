@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Terminal: whoami → Mehmet Akif Kösoğlu, Data Engineering · DWH · LLM. Building llm-wiki-kit, natural-gas-meter-reading and token-watch.">
+  <img src="assets/header.svg" width="100%" alt="Terminal: whoami → Mehmet Akif Kösoğlu, Data Engineering · DWH · LLM. Building llm-wiki-kit and natural-gas-meter-reading.">
 </p>
 
 ### Hi, I'm Mehmet Akif 👋
@@ -18,8 +18,6 @@ tools that help an AI assistant remember what we have already figured out.
   LLM Wiki idea.
 - **[natural-gas-meter-reading](https://github.com/ksglmehmet/natural-gas-meter-reading)** reads the number
   on a gas meter from a photo. When it isn't sure, it doesn't guess.
-- **[token-watch](https://github.com/ksglmehmet/token-watch)** shows which notes an AI assistant actually
-  reads while it answers you.
 
 ### Things I work with
 

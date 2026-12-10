@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
   <title id="t">Mehmet Akif Kösoğlu</title>
-  <desc id="d">A terminal window. whoami: Mehmet Akif Kösoğlu, data engineering, data warehousing and LLMs. Building: llm-wiki-kit, natural-gas-meter-reading, token-watch. Motto: if we are not sure, we don't guess.</desc>
+  <desc id="d">A terminal window. whoami: Mehmet Akif Kösoğlu, data engineering, data warehousing and LLMs. Building: llm-wiki-kit, natural-gas-meter-reading. Motto: if we are not sure, we don't guess.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0d1117"/>
@@ -34,7 +34,7 @@
     <text x="32" y="88" class="l l1"><tspan class="p">❯</tspan><tspan class="c"> whoami</tspan></text>
     <text x="32" y="124" class="l l2"><tspan class="name">Mehmet Akif Kösoğlu</tspan><tspan class="m" dx="14">Data Engineering · DWH · LLM</tspan></text>
     <text x="32" y="168" class="l l3"><tspan class="p">❯</tspan><tspan class="c"> ls ~/building</tspan></text>
-    <text x="32" y="198" class="l l4"><tspan class="a">llm-wiki-kit/</tspan><tspan class="b" dx="22">natural-gas-meter-reading/</tspan><tspan class="y" dx="22">token-watch/</tspan></text>
+    <text x="32" y="198" class="l l4"><tspan class="a">llm-wiki-kit/</tspan><tspan class="b" dx="22">natural-gas-meter-reading/</tspan></text>
     <text x="32" y="242" class="l l5"><tspan class="p">❯</tspan><tspan class="c"> cat ~/motto</tspan></text>
     <text x="32" y="272" class="l l6"><tspan class="m">“If we are not sure, we don't guess.”</tspan></text>
     <rect x="372" y="257" width="10" height="19" fill="#7ee787" class="cur"/>
