@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
+  <title id="t">Mehmet Akif Kösoğlu</title>
+  <desc id="d">A terminal window. whoami: Mehmet Akif Kösoğlu, data engineering, data warehousing and LLMs. Building: llm-wiki-kit, natural-gas-meter-reading, token-watch. Motto: if we are not sure, we don't guess.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7ee787"/>
+      <stop offset="0.5" stop-color="#79c0ff"/>
+      <stop offset="1" stop-color="#d2a8ff"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace; font-size: 17px; }
+    .p { fill: #7ee787; } .c { fill: #e6edf3; } .m { fill: #8b949e; }
+    .a { fill: #79c0ff; } .b { fill: #d2a8ff; } .y { fill: #f2cc60; }
+    .name { font-family: ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 30px; font-weight: 700; fill: url(#glow); }
+    .l { opacity: 0; animation: show 0.01s forwards; }
+    .l1 { animation-delay: 0.3s; } .l2 { animation-delay: 1.0s; } .l3 { animation-delay: 1.8s; }
+    .l4 { animation-delay: 2.5s; } .l5 { animation-delay: 3.3s; } .l6 { animation-delay: 4.0s; }
+    .cur { animation: blink 1s steps(1) infinite 4.2s; opacity: 0; }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .l, .cur { animation: none; opacity: 1; } }
+  </style>
+  <rect width="900" height="300" rx="14" fill="url(#bg)" stroke="#30363d"/>
+  <circle cx="28" cy="26" r="7" fill="#ff5f56"/><circle cx="50" cy="26" r="7" fill="#ffbd2e"/><circle cx="72" cy="26" r="7" fill="#27c93f"/>
+  <text x="450" y="31" text-anchor="middle" class="mono m" style="font-size:13px">~/ksglmehmet — zsh</text>
+  <line x1="0" y1="48" x2="900" y2="48" stroke="#30363d"/>
+
+  <g class="mono">
+    <text x="32" y="88" class="l l1"><tspan class="p">❯</tspan><tspan class="c"> whoami</tspan></text>
+    <text x="32" y="124" class="l l2"><tspan class="name">Mehmet Akif Kösoğlu</tspan><tspan class="m" dx="14">Data Engineering · DWH · LLM</tspan></text>
+    <text x="32" y="168" class="l l3"><tspan class="p">❯</tspan><tspan class="c"> ls ~/building</tspan></text>
+    <text x="32" y="198" class="l l4"><tspan class="a">llm-wiki-kit/</tspan><tspan class="b" dx="22">natural-gas-meter-reading/</tspan><tspan class="y" dx="22">token-watch/</tspan></text>
+    <text x="32" y="242" class="l l5"><tspan class="p">❯</tspan><tspan class="c"> cat ~/motto</tspan></text>
+    <text x="32" y="272" class="l l6"><tspan class="m">“If we are not sure, we don't guess.”</tspan></text>
+    <rect x="372" y="257" width="10" height="19" fill="#7ee787" class="cur"/>
+  </g>
+</svg>
